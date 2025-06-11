@@ -12,7 +12,7 @@ Głównym celem projektu jest stworzenie interfejsu VR do zdalnego sterowania ro
 
 ## 🧭 Spis treści
 
-- [🔧 Instalacja i konfiguracja](🔧 Instalacja i konfiguracja)
+- [🔧 Instalacja i konfiguracja](-#🔧 Instalacja i konfiguracja)
 - 📦 Architektura systemu
 - 🕹️ Integracja Unity z ROS2
 - 🎮 Interakcje VR
