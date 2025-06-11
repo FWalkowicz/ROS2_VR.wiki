@@ -25,3 +25,7 @@ Głównym celem projektu jest stworzenie interfejsu VR do zdalnego sterowania ro
 | Unity     | 6000.1.2f1       | 
 | ROS2      | Humble           | 
 | OS        | Ubuntu 22.04 LTS |
+
+## Linki
+- [RoboticHub](https://github.com/Unity-Technologies/Unity-Robotics-Hub)
+- [Ramie Moveo](https://github.com/jesseweisberg/moveo_ros)
