@@ -1,4 +1,4 @@
-# 🌐 VR ROS2 – Dokumentacja
+## 🌐 VR ROS2 – Dokumentacja
 
 Dokumentacja na projekt Techniki wirtualnej rzeczywistości.
 Ten projekt łączy środowisko wirtualnej rzeczywistości stworzone w Unity z systemem ROS2 (dystrybucja Humble Hawksbill), umożliwiając użytkownikowi intuicyjne sterowanie ramieniem robotycznym BCN3D Moveo w środowisku VR za pomocą interaktywnych suwaków.
@@ -12,7 +12,7 @@ Głównym celem projektu jest stworzenie interfejsu VR do zdalnego sterowania ro
 
 ## 🧭 Spis treści
 
-- 🔧 Instalacja i konfiguracja
+- [🔧 Instalacja i konfiguracja](🔧 Instalacja i konfiguracja)
 - 📦 Architektura systemu
 - 🕹️ Integracja Unity z ROS2
 - 🎮 Interakcje VR
