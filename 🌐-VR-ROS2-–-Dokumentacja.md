@@ -13,7 +13,7 @@ Głównym celem projektu jest stworzenie interfejsu VR do zdalnego sterowania ro
 ## 🧭 Spis treści
 
 - [[🔧 Instalacja i konfiguracja|🔧 Instalacja i konfiguracja]]
-- [[📦 Uruchomienie projektu|📦 Uruchomienie projektu]]qweruio
+- [[📦 Uruchomienie projektu|📦 Uruchomienie projektu]]
 - 🕹️ Integracja Unity z ROS2
 - 🎮 Interakcje VR
 - 🤖 Przykładowe roboty i tematy ROS2
